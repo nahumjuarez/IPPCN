@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Material de investigación anterior
+/legacy/
+
+# Resultados pendientes de publicación
+/output/
