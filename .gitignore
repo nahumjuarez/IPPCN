@@ -227,3 +227,6 @@ __marimo__/
 
 # Resultados pendientes de publicación
 /output/
+
+# Publicaciones históricas de terceros
+/docs/Revista del IPPC/
